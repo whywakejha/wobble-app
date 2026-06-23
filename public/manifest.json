@@ -1,0 +1,24 @@
+{
+  "name": "Wobble",
+  "short_name": "Wobble",
+  "description": "Your gentle daily reflection companion",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060b1e",
+  "theme_color": "#060b1e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/wobble-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/wobble-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

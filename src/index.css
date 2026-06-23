@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-wobble-deep text-wobble-text;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  * {
+    @apply focus:outline-none;
+  }
+}
+
+@layer utilities {
+  .no-focus-ring {
+    @apply focus:ring-0 focus:outline-none;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-wobble-primary to-wobble-secondary bg-clip-text text-transparent;
+  }
+
+  .bg-gradient-wobble {
+    background: linear-gradient(135deg, #00d4c8 0%, #4361ee 100%);
+  }
+}
